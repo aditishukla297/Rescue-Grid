@@ -100,3 +100,6 @@
 .hospital-route-list>div>b i{font-size:11px}
 @media(max-width:700px){.map-action,.enroute-pill,.unit-map-card span:not(.live-pulse),.hospital-unit-list>div>span:nth-child(3),.mobile-map-top>div,.mobile-map-top>button,.map-status-bar b i,.role-link>span,.login-roles button>span{font-size:12px}}
 .incident-dialog-backdrop{position:fixed}
+
+.language-picker{display:inline-flex;align-items:center;gap:7px;color:#65635c;font:12px/1.2 'DM Sans',sans-serif;white-space:nowrap}.language-picker>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.language-picker select{min-height:34px;padding:5px 26px 5px 9px;border:1px solid var(--line);border-radius:0;background:var(--cream);color:var(--black);font:500 12px 'DM Sans',sans-serif;cursor:pointer}.portal-header .language-picker select{background:transparent}.login-header{gap:12px}.header-right,.portal-header-right{gap:12px}
+@media(max-width:700px){.language-picker select{min-height:30px;font-size:11px;padding:4px 20px 4px 6px}.header-right,.portal-header-right{gap:7px}.language-picker{font-size:11px}}
