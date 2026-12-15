@@ -80,3 +80,23 @@
   .driver-phase-action{min-height:38px;padding:9px 11px;font-size:9px;margin-bottom:8px}
 }
 .driver-phase-action:disabled{opacity:.48;cursor:not-allowed}
+
+/* Product UI typography: readable labels, neutral tracking, and sentence case. */
+:root{--mono:'DM Sans',sans-serif}
+.hero-kicker,.eyebrow,.hero-bottom,.proof-strip,.hero-visual-note,.hero-coordinate,.road-footer,.stop-number,.hero-route-tag,.site-footer,.portal-context,.profile-chip,.exit-link,.sidebar-foot,.queue-filters,.incident-id,.incident-row-bottom,.incident-row-top,.map-topline,.map-legend,.map-status-bar,.float-id,.float-metrics span,.gps-status,.mobile-map-top,.sheet-head .eyebrow,.eta-band>div>span,.dispatch-note p,.gps-confirmation,.hospital-live,.patient-card-top,.patient-card-title>div>span,.patient-count,.capacity-row>span,.capacity-summary-head,.readiness-grid>div>span,.hospital-unit-list,.login-mode,.login-story-foot,.login-panel>.eyebrow,.login-form label,.demo-credentials,.login-disclaimer,.login-roles button,.route-panel-heading,.hospital-route-list>div>span,.hospital-route-list>div>small,.route-source,.fastest-hospital-preview>span,.incident-record-grid span,.trip-step,.site-menu button,.incident-row-top span,.incident-row-bottom span,.incident-row>b,.incident-loc,.incident-float>p,.float-metrics b,.button-primary.small,.under-link,.stop-card p,.role-link p,.eta-band b,.navigate-button,.dispatch-note b,.action-button,.hospital-header .eyebrow,.column-head .eyebrow,.hospital-map-head .eyebrow,.quiet-filter,.map-expand,.capacity-row>b,.patient-route,.hospital-unit-list>div>b,.hospital-unit-list strong,.login-role-description span,.login-error,.login-home-link,.route-status,.dialog-secondary,.incident-record-note,.interaction-notice,.login-demo-tag,.destination-block b,.driver-phase-action{font-family:'DM Sans',sans-serif;letter-spacing:normal;text-transform:none;font-size:13px;line-height:1.4}
+.hero-kicker,.portal-context,.map-topline,.login-mode{font-size:14px}
+.proof-strip,.hero-bottom,.road-footer,.site-footer,.sidebar-foot,.incident-row-top,.incident-row-bottom,.hospital-unit-list,.login-story-foot{font-size:12px}
+.section-heading>p,.statement-row>p{font-size:15px;line-height:1.6;letter-spacing:normal}
+.map-status-bar span,.float-metrics span,.eta-band>div>span,.gps-confirmation{font-size:12px}
+.incident-row-top span,.incident-row-bottom span,.incident-row>b,.incident-loc,.incident-float>p,.float-metrics b,.button-primary.small,.under-link,.stop-card p,.role-link p,.eta-band b,.navigate-button,.dispatch-note b,.action-button,.hospital-header .eyebrow,.column-head .eyebrow,.hospital-map-head .eyebrow,.quiet-filter,.map-expand,.capacity-row>b,.patient-route,.hospital-unit-list>div>b,.hospital-unit-list strong,.login-role-description span,.login-error,.login-home-link,.route-status,.dialog-secondary,.incident-record-note,.interaction-notice,.destination-block b,.driver-phase-action,.hospital-route-list>div>b,.hospital-route-list>div>strong,.fastest-hospital-preview>b,.fastest-hospital-preview>strong{font-size:14px}
+.hospital-map .map-legend{font-size:12px}
+.map-topline{max-width:calc(100% - 20px)}
+.map-legend{gap:12px}
+@media(max-width:700px){
+ .hero-kicker,.eyebrow,.hero-coordinate,.hero-route-tag,.stop-number,.road-footer,.proof-strip,.portal-context,.map-topline,.map-legend,.login-mode,.incident-row-top span,.incident-row-bottom span,.incident-row>b,.incident-loc,.incident-float>p,.float-metrics b,.button-primary.small,.under-link,.stop-card p,.role-link p,.eta-band b,.navigate-button,.dispatch-note b,.action-button,.hospital-header .eyebrow,.column-head .eyebrow,.hospital-map-head .eyebrow,.quiet-filter,.map-expand,.capacity-row>b,.patient-route,.hospital-unit-list>div>b,.hospital-unit-list strong,.login-role-description span,.login-error,.login-home-link,.route-status,.dialog-secondary,.incident-record-note,.interaction-notice,.destination-block b,.driver-phase-action{font-size:12px}
+ .map-status-bar{height:55px}.map-legend{gap:8px}
+}
+.map-action,.enroute-pill,.unit-map-card span:not(.live-pulse),.hospital-unit-list>div>span:nth-child(3),.mobile-map-top>div,.mobile-map-top>button,.map-status-bar b i,.role-link>span,.login-roles button>span,.hospital-route-list>div>b i{font-family:'DM Sans',sans-serif;font-size:13px;letter-spacing:normal;text-transform:none}
+.hospital-route-list>div>b i{font-size:11px}
+@media(max-width:700px){.map-action,.enroute-pill,.unit-map-card span:not(.live-pulse),.hospital-unit-list>div>span:nth-child(3),.mobile-map-top>div,.mobile-map-top>button,.map-status-bar b i,.role-link>span,.login-roles button>span{font-size:12px}}
+.incident-dialog-backdrop{position:fixed}
