@@ -1,6 +1,18 @@
 # RescueGrid
 
-Editorial landing page and three role-specific emergency-response portal previews built with React, Vite, Motion, Leaflet, and Lucide.
+RescueGrid is a hackathon prototype for coordinating emergency response across administration, ambulance crews, and hospital staff.
+
+## Live demo
+
+**[Open RescueGrid](https://rescuegrid.nirikshak.site)**
+
+## Features
+
+- Administration portal with an incident queue and hospital route comparison.
+- Ambulance portal with destination, arrival, and patient handover steps.
+- Hospital portal with incoming requests and readiness controls.
+- Road routes and estimated drive times from OSRM using OpenStreetMap data.
+- English, Hindi, and Kannada language options for key interface controls.
 
 ## Run locally
 
@@ -9,12 +21,31 @@ npm install
 npm run dev
 ```
 
-The operational portals currently use clearly marked static demo records. They do not receive live GPS or incident updates. The ambulance preview labels its coordinates as sample data.
+Open the local URL printed by Vite.
 
-## Map tiles
+To create and preview a production build
 
-By default, maps use OpenStreetMap's standard raster tiles with visible OSM attribution. Set `VITE_OSM_TILE_URL` and `VITE_OSM_ATTRIBUTION` to select another OSM-compatible provider and its required credit.
+```sh
+npm run build
+npm run preview
+```
 
-To use CARTO Positron tiles, request a key, accept CARTO's basemap terms, and set `VITE_CARTO_API_KEY` in `.env.local`. CARTO requires prominent CARTO and OpenStreetMap credit. Its current basemap offer is capped at 5 million monthly tile requests for non-commercial use and 1 million for commercial use under the free tiers. CARTO's terms prohibit using its basemaps for real-time turn-by-turn vehicle navigation or displaying the map on a moving vehicle. Keep CARTO in a stationary operations view and use an appropriately licensed provider for any in-vehicle navigation.
+## Demo access
 
-The OpenStreetMap Foundation's public tile servers are capacity-limited and require visible attribution. Use them as a low-volume fallback, follow the tile usage policy, and switch to a provider sized for production traffic.
+Choose a portal on the landing page. The login screen fills in the demo credentials for the selected role.
+
+| Role | Email | Password |
+| --- | --- | --- |
+| Administration | admin@rescuegrid.demo | demo123 |
+| Ambulance rider | rider@rescuegrid.demo | demo123 |
+| Hospital staff | hospital@rescuegrid.demo | demo123 |
+
+## Prototype scope
+
+Incidents, hospital capacity, and vehicle locations are sample data. Sign-in and workflow state are local to the browser. Live GPS, hardware integration, and shared dispatch are not connected. Route estimates use road network data without live traffic.
+
+## Maps
+
+Maps use OpenStreetMap tiles by default with attribution. Set `VITE_OSM_TILE_URL` and `VITE_OSM_ATTRIBUTION` to use another compatible tile provider.
+
+To use CARTO Positron, configure `VITE_CARTO_API_KEY` in `.env.local` and follow CARTO's terms. CARTO basemaps are for stationary views here and must not be used for real-time vehicle navigation. Public tile and routing services have usage limits.
