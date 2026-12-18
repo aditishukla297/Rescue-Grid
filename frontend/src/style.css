@@ -103,3 +103,20 @@
 
 .language-picker{display:inline-flex;align-items:center;gap:7px;color:#65635c;font:12px/1.2 'DM Sans',sans-serif;white-space:nowrap}.language-picker>span{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}.language-picker select{min-height:34px;padding:5px 26px 5px 9px;border:1px solid var(--line);border-radius:0;background:var(--cream);color:var(--black);font:500 12px 'DM Sans',sans-serif;cursor:pointer}.portal-header .language-picker select{background:transparent}.login-header{gap:12px}.header-right,.portal-header-right{gap:12px}
 @media(max-width:700px){.language-picker select{min-height:30px;font-size:11px;padding:4px 20px 4px 6px}.header-right,.portal-header-right{gap:7px}.language-picker{font-size:11px}}
+
+/* ---- Live ESP32 tracker on map ---- */
+.tracker-icon{background:#2a8b59!important;border-color:#16402c!important;position:relative;overflow:visible}
+.tracker-icon svg{stroke:#fff!important}
+.tracker-ring{position:absolute;inset:-6px;border-radius:50%;border:2px solid #2a8b59;animation:trackerPulse 1.8s ease-out infinite;pointer-events:none}
+@keyframes trackerPulse{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.device-chip{position:absolute;top:58px;left:18px;z-index:401;display:flex;align-items:center;gap:8px;padding:8px 11px;background:var(--cream);border:1px solid var(--line);box-shadow:0 2px 8px #1111;font-family:var(--mono);font-size:8px;text-transform:uppercase;letter-spacing:.045em;max-width:calc(100% - 36px)}
+.device-chip span{color:#77766f;padding-left:8px;border-left:1px solid var(--line)}
+.device-chip button{border:1px solid var(--black);background:transparent;font:inherit;padding:3px 7px;text-transform:uppercase}
+.device-chip button.is-on{background:var(--yellow)}
+.device-dot{width:7px;height:7px;border-radius:50%;background:#999;flex:0 0 auto}
+.device-chip.live .device-dot{background:#2a8b59;box-shadow:0 0 0 3px rgba(42,139,89,.2)}
+.device-chip.warn .device-dot{background:var(--yellow);border:1px solid var(--black)}
+.device-chip.alert{background:#fbe9e7;border-color:var(--red);color:var(--red)}
+.device-chip.alert .device-dot{background:var(--red);animation:trackerPulse 1s infinite}
+.device-chip.off .device-dot{background:#b5b2a6}
+@media(max-width:700px){.device-chip{top:92px;left:10px;font-size:6px;padding:6px 8px;gap:5px}.device-chip span{padding-left:5px}}
