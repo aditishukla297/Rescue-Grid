@@ -1,10 +1,13 @@
 import { useEffect, useRef, useState } from "react";
 
-// Backend URL: set VITE_DEVICE_API_URL in .env.local (e.g. http://192.168.1.10:8000).
-// Default: same host the page was opened from, port 8000 (works on laptop + phones on same WiFi).
-const API_BASE =
-  import.meta.env.VITE_DEVICE_API_URL ||
-  `http://${typeof window !== "undefined" && window.location.hostname ? window.location.hostname : "127.0.0.1"}:8000`;
+// The Vite proxy serves the backend through the page origin by default.
+const API_BASE = (import.meta.env.VITE_DEVICE_API_URL || "").replace(/\/$/, "");
+
+function hasValidCoordinates(data) {
+  return data?.gps_valid === true &&
+    typeof data.latitude === "number" && Number.isFinite(data.latitude) && Math.abs(data.latitude) <= 90 &&
+    typeof data.longitude === "number" && Number.isFinite(data.longitude) && Math.abs(data.longitude) <= 180;
+}
 
 const POLL_MS = 2000;
 const OFFLINE_AFTER_MS = 8000; // no new packet from ESP32 for this long => offline
@@ -40,7 +43,7 @@ export default function useRescueGridDevice(enabled = true) {
 
           const lat = Number(data.latitude);
           const lng = Number(data.longitude);
-          if (data.gps_valid === true && Number.isFinite(lat) && Number.isFinite(lng)) {
+          if (hasValidCoordinates(data)) {
             setTrail((prev) => {
               const last = prev[prev.length - 1];
               if (last && last[0] === lat && last[1] === lng) return prev;
@@ -67,10 +70,7 @@ export default function useRescueGridDevice(enabled = true) {
   const ageMs = hasPacket && lastChangeAt.current ? now - lastChangeAt.current : null;
   const online = hasPacket && ageMs !== null && ageMs < OFFLINE_AFTER_MS && !error;
 
-  const gpsValid =
-    device?.gps_valid === true &&
-    Number.isFinite(Number(device.latitude)) &&
-    Number.isFinite(Number(device.longitude));
+  const gpsValid = hasValidCoordinates(device);
 
   const position = gpsValid ? [Number(device.latitude), Number(device.longitude)] : null;
   const obstacle = online && device?.event === "OBSTACLE_DETECTED";

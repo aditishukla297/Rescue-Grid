@@ -20,7 +20,13 @@ RescueGrid is a hackathon prototype for coordinating emergency response across a
 2. In the ESP32 sketch set `SERVER_URL` to `http://<laptop-ip>:8000/api/device/event` (laptop and ESP32 on the same WiFi).
 3. Start the frontend (`cd frontend`, `npm install`, `npm run dev`) and open a portal. A green car marker, trail and status chip appear once the GPS has a fix.
 
-Frontend reads `http://<current-host>:8000/api/device/latest` every 2 seconds. To point it elsewhere set `VITE_DEVICE_API_URL` in `.env.local`. Note: a site served over HTTPS (like the hosted demo) cannot call a plain `http://` backend, so run it locally or put the backend behind HTTPS.
+The frontend reads `/api/device/latest` every 2 seconds through the Vite proxy. By default, the proxy connects to `http://127.0.0.1:8000`. Set `DEVICE_API_PROXY_TARGET` in the Vite process environment if the backend runs elsewhere. This allows the HTTPS frontend to read from a backend on the same server. If hosting static files directly, configure your web server to proxy `/api/device/latest` to FastAPI. A separate HTTPS API can also be configured with `VITE_DEVICE_API_URL` in `frontend/.env.local` before building.
+
+The device must be able to reach the backend's POST endpoint. Keep the device endpoint on a trusted network or add authentication before exposing it publicly. Device data is stored in memory and is lost when the backend restarts.
+
+## Deploy on the existing server
+
+From the repository root, run `git pull --ff-only origin main`, then `npm run build` and `pm2 restart rescuegrid`. The root build command installs the frontend dependencies and builds the app. Start the FastAPI backend separately on port 8000 for live tracking.
 
 ## Run locally (frontend folder)
 
