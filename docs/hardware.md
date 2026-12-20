@@ -4,7 +4,11 @@
 
 ![RescueGrid physical prototype](hardware-prototype.jpeg)
 
-[AI-enhanced illustration](hardware-illustration.png) is available for presentation use. The photo above is the build reference.
+## Hardware illustration
+
+![RescueGrid hardware illustration](hardware-illustration.png)
+
+AI-enhanced illustration for presentation use.
 
 ## Parts
 

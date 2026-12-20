@@ -4,6 +4,12 @@ Emergency response and hospital coordination for road crashes.
 
 **[Live demo](https://rescuegrid.nirikshak.site)** · **[Demo video](https://drive.google.com/file/d/1CU1swLhGXEu6l4UGs3RKaWE9Se1kNkhs/view?usp=sharing)** · **[Pitch deck](https://drive.google.com/file/d/1xcruP2unzPB4ZF0bdhCFIHzbfNbms7EN/view?usp=sharing)** · [Idea submission](docs/RescueGrid_Idea_Submission.pdf)
 
+## Hardware prototype illustration
+
+![RescueGrid hardware prototype illustration](docs/hardware-illustration.png)
+
+*AI-enhanced illustration. [Original build photo](docs/hardware-prototype.jpeg).*
+
 ## 1. Theme and problem
 
 **Theme** Emergency Care that Saves Crash Victims.
