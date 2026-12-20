@@ -2,7 +2,7 @@
 
 Emergency response and hospital coordination for road crashes.
 
-**[Live demo](https://rescuegrid.nirikshak.site)** ·**[Demovideo]https://drive.google.com/file/d/1Yh5PMtwL4-zhbbSOB_vj50CIt51RlGx8/view?usp=drive_link** · **[Pitch deck](https://drive.google.com/file/d/1xcruP2unzPB4ZF0bdhCFIHzbfNbms7EN/view?usp=sharing)** · [Idea submission](docs/RescueGrid_Idea_Submission.pdf)
+**[Live demo](https://rescuegrid.nirikshak.site)** ·**[Demovideo]https://drive.google.com/file/d/1Yh5PMtwL4-zhbbSOB_vj50CIt51RlGx8/view?usp=drive_link** · **[Pitch deck]https://drive.google.com/drive/folders/1XJAWY8olVLVhNNPIVbFhr_0VYiODbP0o?usp=sharing** · [Idea submission](docs/RescueGrid_Idea_Submission.pdf)
 
 ## Hardware prototype illustration
 
