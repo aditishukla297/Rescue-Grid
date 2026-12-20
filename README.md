@@ -20,7 +20,7 @@ RescueGrid is a hackathon prototype for coordinating emergency response across a
 2. In the ESP32 sketch set `SERVER_URL` to `http://<laptop-ip>:8000/api/device/event` (laptop and ESP32 on the same WiFi).
 3. Start the frontend (`cd frontend`, `npm install`, `npm run dev`) and open a portal. A green car marker, trail and status chip appear once the GPS has a fix.
 
-The frontend reads `/api/device/latest` every 2 seconds through the Vite proxy. By default, the proxy connects to `http://127.0.0.1:8000`. Set `DEVICE_API_PROXY_TARGET` in the Vite process environment if the backend runs elsewhere. This allows the HTTPS frontend to read from a backend on the same server. If hosting static files directly, configure your web server to proxy `/api/device/latest` to FastAPI. A separate HTTPS API can also be configured with `VITE_DEVICE_API_URL` in `frontend/.env.local` before building.
+When `VITE_ENABLE_DEVICE_TRACKING=true` is set before building, the frontend reads `/api/device/latest` every 2 seconds through the Vite proxy. By default, the proxy connects to `http://127.0.0.1:8000`. Set `DEVICE_API_PROXY_TARGET` in the Vite process environment if the backend runs elsewhere. This allows the HTTPS frontend to read from a backend on the same server. If hosting static files directly, configure your web server to proxy `/api/device/latest` to FastAPI. A separate HTTPS API can also be configured with `VITE_DEVICE_API_URL` in `frontend/.env.local` before building.
 
 The device must be able to reach the backend's POST endpoint. Keep the device endpoint on a trusted network or add authentication before exposing it publicly. Device data is stored in memory and is lost when the backend restarts.
 
@@ -58,7 +58,7 @@ Choose a portal on the landing page. The login screen fills in the demo credenti
 
 ## Prototype scope
 
-Incidents, hospital capacity, and vehicle locations are sample data. Sign-in and workflow state are local to the browser. The ESP32 car tracker (GPS + ultrasonic) shows up live on every portal map when the backend is running. Shared dispatch is not connected. Route estimates use road network data without live traffic.
+Incidents, hospital capacity, and vehicle locations are sample data. Sign-in and workflow state are local to the browser. The optional ESP32 tracker is disabled by default for the Bareilly demonstration. Enable it explicitly before building to show device data. Shared dispatch is not connected. Route estimates use road network data without live traffic.
 
 ## Maps
 
@@ -72,3 +72,9 @@ To use CARTO Positron, configure `VITE_CARTO_API_KEY` in `.env.local` and follow
 frontend/   React + Vite app (src, public, package.json)
 backend/    FastAPI server (server.py, requirements.txt)
 ```
+
+## Bareilly demonstration
+
+The public demonstration starts at the public Bareilly Junction railway station reference point. Change `demoLocation` in `frontend/src/lib/location.js` for a local recording.
+
+Hospital coordinates are stored locally and distances are straight-line estimates. The administrator can select a hospital. The ambulance and hospital views share an illustrative 20-second trip in the current browser session. The displayed line is schematic, with no road ETA. Map tiles require internet access. The emergency button raises an in-session alert.

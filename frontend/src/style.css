@@ -120,3 +120,38 @@
 .device-chip.alert .device-dot{background:var(--red);animation:trackerPulse 1s infinite}
 .device-chip.off .device-dot{background:#b5b2a6}
 @media(max-width:700px){.device-chip{top:92px;left:10px;font-size:6px;padding:6px 8px;gap:5px}.device-chip span{padding-left:5px}}
+
+.location-controls{display:grid;gap:7px;padding:14px 12px;border-top:1px solid var(--line);font-size:12px}
+.location-controls small{font-size:11px;line-height:1.4;color:#555}
+.location-controls button{background:var(--cream);border:1px solid #777;padding:7px;text-align:left;cursor:pointer;font:inherit}
+.location-controls button[aria-pressed=true]{background:var(--yellow)}
+.location-controls form,.location-controls label{display:grid;gap:4px}
+.location-controls input{width:100%;padding:5px;border:1px solid #aaa;background:white;font:inherit}
+.incident-sidebar{overflow-y:auto}
+
+.simulate-accident{display:flex;align-items:center;justify-content:center;gap:8px;margin:12px 14px;padding:10px 12px;background:#a51d24;color:white;border:1px solid #85161c;font:600 13px 'DM Sans',sans-serif;cursor:pointer}
+.simulate-accident:hover{background:#85161c}
+.accident-alert{position:fixed;inset:0;z-index:10000;display:grid;place-items:center;background:#b20d19;color:white;text-align:center;animation:alert-enter .2s ease-out}
+.accident-alert-content{padding:24px}
+.accident-alert-icon{display:grid;place-items:center;margin:0 auto 22px;width:90px;height:90px;border:2px solid rgba(255,255,255,.75);border-radius:50%}
+.accident-alert-content>span{font:600 13px 'DM Mono',monospace;letter-spacing:.16em}
+.accident-alert h2{font:700 clamp(36px,7vw,100px)/1.05 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin:16px 0}
+.accident-alert p{font-size:clamp(17px,2.4vw,30px);margin:0}
+@keyframes alert-enter{from{opacity:0}to{opacity:1}}
+.incident-location-reveal{position:absolute;top:58px;left:16px;z-index:450;display:flex;align-items:center;gap:10px;max-width:calc(100% - 32px);padding:12px 14px;background:#eeeae0;border:1px solid #111210;box-shadow:0 4px 14px #0002;color:#111210}
+.incident-location-reveal>div{display:grid;gap:3px}
+.incident-location-reveal strong{font-size:14px}
+.incident-location-reveal span{font:11px 'DM Mono',monospace}
+.incident-location-reveal button{border:0;background:transparent;cursor:pointer;padding:4px}
+@media(prefers-reduced-motion:reduce){.accident-alert{animation:none}}
+.select-hospital{grid-column:2/-1;justify-self:start;background:var(--cream);border:1px solid var(--line);padding:5px 9px;font:600 11px 'DM Sans',sans-serif;cursor:pointer}
+.select-hospital:hover{background:var(--yellow)}
+.emergency-notice{position:relative;z-index:510;display:flex;align-items:center;gap:10px;padding:10px 20px;background:#a51d24;color:white;font:600 13px 'DM Sans',sans-serif}
+.emergency-notice button{margin-left:auto;background:white;color:#85161c;border:0;padding:7px 12px;cursor:pointer;font:inherit}
+.trip-map-note{position:absolute;left:18px;top:60px;z-index:401;background:var(--cream);padding:6px 9px;font:11px 'DM Sans',sans-serif;color:var(--black)}
+.trip-progress-meter{display:grid;gap:6px;margin:10px 0;font:12px 'DM Sans',sans-serif}
+.trip-progress-meter progress{width:100%;accent-color:#d9a900}
+.ambulance-destination{display:flex;gap:9px;align-items:flex-start;padding:10px 0;border-bottom:1px solid var(--line);margin-bottom:10px}
+.ambulance-destination>div{display:grid;gap:3px}
+.ambulance-destination small,.ambulance-destination span{font:11px 'DM Sans',sans-serif;color:#66645d}
+.ambulance-destination b{font:600 15px 'DM Sans',sans-serif}
