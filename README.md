@@ -2,7 +2,7 @@
 
 Emergency response and hospital coordination for road crashes.
 
-**[Live demo](https://rescuegrid.nirikshak.site)** · **[Demo video](https://drive.google.com/file/d/1CU1swLhGXEu6l4UGs3RKaWE9Se1kNkhs/view?usp=sharing)** · **[Pitch deck](https://drive.google.com/file/d/1xcruP2unzPB4ZF0bdhCFIHzbfNbms7EN/view?usp=sharing)** · [Idea submission](docs/RescueGrid_Idea_Submission.pdf)
+**[Live demo](https://rescuegrid.nirikshak.site)** ·**[Demovideo]https://drive.google.com/file/d/1Yh5PMtwL4-zhbbSOB_vj50CIt51RlGx8/view?usp=drive_link** · **[Pitch deck](https://drive.google.com/file/d/1xcruP2unzPB4ZF0bdhCFIHzbfNbms7EN/view?usp=sharing)** · [Idea submission](docs/RescueGrid_Idea_Submission.pdf)
 
 ## Hardware prototype illustration
 
@@ -127,15 +127,14 @@ python -m unittest discover -s tests -v
 
 ## 7. Demo and pitch
 
-- [Demo video](https://drive.google.com/file/d/1CU1swLhGXEu6l4UGs3RKaWE9Se1kNkhs/view?usp=sharing)
-- [Pitch deck](https://drive.google.com/file/d/1xcruP2unzPB4ZF0bdhCFIHzbfNbms7EN/view?usp=sharing)
-- [Idea submission PDF](docs/RescueGrid_Idea_Submission.pdf)
-- [Presentation guide](docs/pitch-guide.md)
+- [Demo video] https://drive.google.com/file/d/1Yh5PMtwL4-zhbbSOB_vj50CIt51RlGx8/view?usp=drive_link
+
+Project zip file and pdf drive link --> https://drive.google.com/drive/folders/1XJAWY8olVLVhNNPIVbFhr_0VYiODbP0o?usp=sharing
 - [Live demo](https://rescuegrid.nirikshak.site)
 
 ## 8. Team
 
-Team Astrava
+Team Sankalp
 
 | Member | Contribution |
 | --- | --- |
