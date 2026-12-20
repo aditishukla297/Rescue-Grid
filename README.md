@@ -84,7 +84,7 @@ For a physical device on a trusted LAN, bind the API to the appropriate LAN inte
 
 ## 5. Data and components
 
-The Bareilly reference points are in [location.js](frontend/src/lib/location.js). The sample event uses the Bareilly Junction reference point. Hospital coordinates are reference points and require verification before real deployment.
+The NEO-6M GPS module supplies location updates to the ESP32, which can send them to the RescueGrid API. The Bareilly demonstration includes sample incident and hospital data.
 
 The following is an illustrative parts budget in INR. Listed prices are examples and may differ from actual receipts. The subtotal covers only the priced items.
 
