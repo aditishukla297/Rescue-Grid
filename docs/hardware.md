@@ -2,11 +2,11 @@
 
 ## Build photo
 
-![RescueGrid physical prototype](hardware-prototype.jpeg)
+<img src="hardware-prototype.jpeg" alt="RescueGrid physical prototype" width="280">
 
 ## Hardware illustration
 
-![RescueGrid hardware illustration](hardware-illustration.png)
+<img src="hardware-illustration.png" alt="RescueGrid hardware illustration" width="280">
 
 AI-enhanced illustration for presentation use.
 

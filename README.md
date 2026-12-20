@@ -6,7 +6,7 @@ Emergency response and hospital coordination for road crashes.
 
 ## Hardware prototype illustration
 
-![RescueGrid hardware prototype illustration](docs/hardware-illustration.png)
+<img src="docs/hardware-illustration.png" alt="RescueGrid hardware prototype illustration" width="280">
 
 *AI-enhanced illustration. [Original build photo](docs/hardware-prototype.jpeg).*
 
