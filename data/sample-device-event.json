@@ -1,0 +1,9 @@
+{
+  "device_id": "RESCUEGRID-DEMO-01",
+  "latitude": 28.3369682,
+  "longitude": 79.410857,
+  "gps_valid": true,
+  "event": "LOCATION_UPDATE",
+  "satellites": 6,
+  "distance_cm": 42
+}
